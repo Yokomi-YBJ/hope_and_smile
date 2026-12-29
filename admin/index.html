@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administration | Hope and Smile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <style>
+    @media (max-width: 800px) {
+      .admin-layout { grid-template-columns: 1fr; }
+      .admin-sidebar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="../index.html" class="logo">Hope and Smile</a>
+      <nav class="admin-nav">
+        <a href="#" class="active">Tableau de bord</a>
+        <a href="#">Contenus</a>
+        <a href="#">Actualites</a>
+        <a href="#">Demandes d'adhesion</a>
+        <a href="#">Partenariats</a>
+        <a href="#">Medias</a>
+        <a href="#">Parametres</a>
+        <a href="../index.html">Retour au site</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <h1>Tableau de bord</h1>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Maquette fonctionnelle de l'espace d'administration.</p>
+      <div class="admin-note">
+        <strong>Protection des donnees.</strong> Authentification obligatoire (mot de passe fort, sessions limitees). Acces reserve aux responsables. Minimisation des donnees collectees (adhesion, contact). Pas de revente. Sauvegardes chiffrees prevues. Logs d'acces. Conformite aux bonnes pratiques locales et au respect de la vie privee des membres et des enfants.
+      </div>
+      <div class="admin-cards">
+        <div class="admin-stat">
+          <div class="value">12</div>
+          <div class="label">Demandes d'adhesion</div>
+        </div>
+        <div class="admin-stat">
+          <div class="value">4</div>
+          <div class="label">Messages contact</div>
+        </div>
+        <div class="admin-stat">
+          <div class="value">2</div>
+          <div class="label">Actualites en brouillon</div>
+        </div>
+        <div class="admin-stat">
+          <div class="value">28</div>
+          <div class="label">Medias en bibliotheque</div>
+        </div>
+      </div>
+      <div style="margin-top: 2.5rem; background: var(--bg-pure); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-soft);">
+        <h2 style="font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 0.75rem;">Architecture prevue</h2>
+        <ul style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7;">
+          <li>Authentification protegee (sessions, eventuellement 2FA)</li>
+          <li>CRUD textes, photos, actualites</li>
+          <li>Consultation et export des demandes d'adhesion / partenariat</li>
+          <li>Gestion des medias (upload, optimisation, legende)</li>
+          <li>Journal des modifications</li>
+          <li>Sauvegarde et restauration</li>
+        </ul>
+        <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">Cette page est une maquette front. Le backend (API, base de donnees, auth) reste a implementer selon le stack choisi (voir note d'architecture).</p>
+      </div>
+      <p style="margin-top: 2rem;">
+        <a href="../index.html" class="btn btn-secondary">Retour au site public</a>
+      </p>
+    </main>
+  </div>
+</body>
+</html>
